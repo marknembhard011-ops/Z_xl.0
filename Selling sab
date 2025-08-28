@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steal a Brainrot Pets</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background: #222;
+      color: white;
+      padding: 20px;
+    }
+    .pet-card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      display: inline-block;
+      width: 250px;
+      margin: 15px;
+      padding: 15px;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    }
+    .pet-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .btn:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🐾 My Brainrot Pets 🐾</h1>
+    <p>Check out my pets! DM me on Roblox if you want to trade.</p>
+  </header>
+
+  <div class="pet-card">
+    <img src="https://via.placeholder.com/250x150.png?text=Cat+Pet" alt="Cat Pet">
+    <h2>Rare Cat 🐱</h2>
+    <p>Super rare kitty from Steal a Brainrot.</p>
+    <a class="btn" href="https://www.roblox.com/users/YOUR-ID/profile">Trade with me</a>
+  </div>
+
+  <div class="pet-card">
+    <img src="https://via.placeholder.com/250x150.png?text=Dog+Pet" alt="Dog Pet">
+    <h2>Epic Dog 🐶</h2>
+    <p>Loyal and strong, perfect pet!</p>
+    <a class="btn" href="https://www.roblox.com/users/YOUR-ID/profile">Trade with me</a>
+  </div>
+
+  <footer style="margin-top:40px; padding:20px; background:#222; color:white;">
+    <p>Made with ❤️ by [Your Name]</p>
+  </footer>
+</body>
+</html>
